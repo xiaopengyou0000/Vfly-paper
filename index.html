@@ -22,8 +22,7 @@
   <meta name="twitter:image" content="https://xiaopengyou0000.github.io/Vfly-paper/og.jpg">
 
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="fonts/instrument-serif-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/inter-italic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -59,13 +58,12 @@
 
         <figure class="figure video-figure hero-figure">
           <div class="video-wrap">
-            <video id="heroVideo" muted loop playsinline preload="metadata" poster="4.jpg" width="1424" height="464">
-              <source src="4.mp4" type="video/mp4">
+            <video id="heroVideo" muted loop playsinline preload="metadata" poster="hero.jpg" width="1200" height="300">
+              <source src="hero.mp4" type="video/mp4">
             </video>
-            <div class="camera-band" aria-hidden="true"><span>Camera</span><span>0.5 → 4.0 s</span></div>
             <button class="video-toggle" id="heroToggle" type="button" aria-pressed="false" aria-label="Play or pause the video">Pause</button>
           </div>
-          <figcaption><span class="fig-label">Video</span> A four-second guess in the Unity ACRO simulator. Left: the camera. Middle: the real future frame, as the model sees it. Right: Vfly’s guess. The colors are a way to compare features, not the photo itself.</figcaption>
+          <figcaption><span class="fig-label">Video</span> A validation example in the Unity ACRO simulator, 30 fps. Left: the camera. Middle: the real future frame, as the model sees it. Right: Vfly’s guess. The colors are a way to compare features, not the photo itself. Black areas are where the future frame wasn’t available; Vfly still fills the whole map.</figcaption>
         </figure>
 
         <dl class="facts">
@@ -158,7 +156,7 @@
       <div class="wrap section-inner">
         <p class="section-kicker">03 · Four flights</p>
         <h2>Four flights. Four guesses.</h2>
-        <p class="lead">These are four separate simulator flights. Vfly got the same deal in each one: 16 frames of history and the stick moves for the next few seconds. In each clip, left is the camera, middle is the real future, right is Vfly’s guess.</p>
+        <p class="lead">These are four of the lowest-error validation flights. Vfly got the same deal in each one: 16 frames of history and the stick moves for the next few seconds. In each clip, left is the camera, middle is the real future, right is Vfly’s guess.</p>
 
         <div class="gallery-bar">
           <p>Left: camera. Middle: the real future. Right: Vfly’s guess.</p>
@@ -167,24 +165,24 @@
 
         <div class="gallery">
           <figure class="figure flight-figure">
-            <div class="video-wrap"><video class="clip" muted loop playsinline preload="metadata" poster="1.jpg" width="1424" height="464"><source src="1.mp4" type="video/mp4"></video><div class="camera-band" aria-hidden="true"><span>Camera</span></div></div>
-            <figcaption><span class="flight-num">Flight 01</span><span class="flight-meta">Unity ACRO run · 0.5–4.0 s</span></figcaption>
+            <div class="video-wrap"><video class="clip" muted loop playsinline preload="metadata" poster="1.jpg" width="1200" height="300"><source src="1.mp4" type="video/mp4"></video></div>
+            <figcaption><span class="flight-num">Flight 01</span><span class="flight-meta">Unity ACRO · 30 fps</span></figcaption>
           </figure>
           <figure class="figure flight-figure">
-            <div class="video-wrap"><video class="clip" muted loop playsinline preload="metadata" poster="2.jpg" width="1424" height="464"><source src="2.mp4" type="video/mp4"></video><div class="camera-band" aria-hidden="true"><span>Camera</span></div></div>
-            <figcaption><span class="flight-num">Flight 02</span><span class="flight-meta">Unity ACRO run · 0.5–4.0 s</span></figcaption>
+            <div class="video-wrap"><video class="clip" muted loop playsinline preload="metadata" poster="2.jpg" width="1200" height="300"><source src="2.mp4" type="video/mp4"></video></div>
+            <figcaption><span class="flight-num">Flight 02</span><span class="flight-meta">Unity ACRO · 30 fps</span></figcaption>
           </figure>
           <figure class="figure flight-figure">
-            <div class="video-wrap"><video class="clip" muted loop playsinline preload="metadata" poster="3.jpg" width="1424" height="464"><source src="3.mp4" type="video/mp4"></video><div class="camera-band" aria-hidden="true"><span>Camera</span></div></div>
-            <figcaption><span class="flight-num">Flight 03</span><span class="flight-meta">Unity ACRO run · 0.5–4.0 s</span></figcaption>
+            <div class="video-wrap"><video class="clip" muted loop playsinline preload="metadata" poster="3.jpg" width="1200" height="300"><source src="3.mp4" type="video/mp4"></video></div>
+            <figcaption><span class="flight-num">Flight 03</span><span class="flight-meta">Unity ACRO · 30 fps</span></figcaption>
           </figure>
           <figure class="figure flight-figure">
-            <div class="video-wrap"><video class="clip" muted loop playsinline preload="metadata" poster="4.jpg" width="1424" height="464"><source src="4.mp4" type="video/mp4"></video><div class="camera-band" aria-hidden="true"><span>Camera</span></div></div>
-            <figcaption><span class="flight-num">Flight 04</span><span class="flight-meta">Unity ACRO run · 0.5–4.0 s</span></figcaption>
+            <div class="video-wrap"><video class="clip" muted loop playsinline preload="metadata" poster="4.jpg" width="1200" height="300"><source src="4.mp4" type="video/mp4"></video></div>
+            <figcaption><span class="flight-num">Flight 04</span><span class="flight-meta">Unity ACRO · 30 fps</span></figcaption>
           </figure>
         </div>
 
-        <p class="gallery-note">Unity ACRO runs from the authors, December 2026. The colored squares are features, not photos.</p>
+        <p class="gallery-note">Validation flights from the paper, 30 fps. The clips end when the recorded flight ends; the paper reports the average. Black areas in the target maps are where the future frame wasn’t available.</p>
       </div>
     </section>
 

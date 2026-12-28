@@ -13,17 +13,16 @@ tested, and what it still cannot do.
 
 The page includes:
 
-- A four-second simulator clip.
+- A 30 fps simulator clip from the paper’s best validation example.
 - A draggable comparison between the real future frame and Vfly's guess.
-- Four separate simulator flights.
+- Four more low-error validation flights.
 - The command-swap test and the error-over-time chart.
 - The limitations, BibTeX, and author contact details.
 
 ## Built with
 
 - Plain HTML, CSS, and JavaScript. No build step.
-- [Instrument Serif](https://fonts.google.com/specimen/Instrument+Serif) and
-  [Inter](https://fonts.google.com/specimen/Inter), self-hosted in `fonts/`.
+- [Inter](https://fonts.google.com/specimen/Inter), self-hosted in `fonts/`.
 - Layout inspired by [Nerfies](https://nerfies.github.io/) and the
   [Academic Project Page Template](https://github.com/eliahuhorwitz/Academic-project-page-template).
 - Paper figures and simulator clips: the authors. Paper: arXiv:2612.16377,
@@ -31,6 +30,8 @@ The page includes:
 
 The chart in the results section uses the paper's validation data and was redrawn
 with plain labels. The pipeline figure and the interactive frames come from the paper.
+The hero and gallery clips are carved from the paper's native 30 fps validation videos,
+using the recorded-command branch; earlier 10 fps page clips were replaced.
 
 ## Files
 
