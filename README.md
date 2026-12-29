@@ -6,10 +6,11 @@ Zhao Tao and Bailing Tian, Tianjin University.
 
 ![Vfly project page](og.jpg)
 
-Vfly takes 16 frames of camera footage and the pilot's stick moves, then guesses the
-next four seconds of what the camera will see. The project page is a plain-language
-walkthrough of the paper: what the model gets, what it predicts, how the guess is
-tested, and what it still cannot do.
+Vfly learns control-driven visual dynamics for drone flight. It reads 16 frames of
+history and the controls already flown, builds a predictive state, then rolls it
+forward under future stick commands to predict future visual features. The project
+page is a plain-language walkthrough of the paper: what the model gets, what it
+predicts, how the guess is tested, and what it still cannot do.
 
 The page includes a 20-second A/B film, plus:
 

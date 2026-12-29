@@ -4,21 +4,21 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Vfly · What will the drone see next?</title>
-  <meta name="description" content="Vfly takes 16 frames of camera footage and the pilot's stick moves, then guesses the next four seconds of the view. No GPS, no map, no new pictures.">
+  <meta name="description" content="Vfly learns control-driven visual dynamics for drone flight: 16 frames and past controls set up a predictive state; future stick commands drive it forward to future visual features. No GPS, no map, no new pictures.">
   <meta name="author" content="Zhao Tao, Bailing Tian">
   <meta name="theme-color" content="#f3eee4">
   <link rel="canonical" href="https://xiaopengyou0000.github.io/Vfly-paper/">
 
   <meta property="og:type" content="article">
   <meta property="og:title" content="Vfly · What will the drone see next?">
-  <meta property="og:description" content="Give it 16 frames and the pilot's stick moves. Vfly guesses the next four seconds of what the drone's camera will see. No GPS, no map, no new pictures.">
+  <meta property="og:description" content="Give it 16 frames and the controls already flown. Vfly rolls a predictive state forward under future stick commands and predicts the drone’s future visual state. No GPS, no map, no new pictures.">
   <meta property="og:url" content="https://xiaopengyou0000.github.io/Vfly-paper/">
   <meta property="og:image" content="https://xiaopengyou0000.github.io/Vfly-paper/og.jpg?v=3">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Vfly · What will the drone see next?">
-  <meta name="twitter:description" content="Give it 16 frames and the pilot's stick moves. Vfly guesses the next four seconds of what the drone's camera will see. No GPS, no map, no new pictures.">
+  <meta name="twitter:description" content="Give it 16 frames and the controls already flown. Vfly rolls a predictive state forward under future stick commands and predicts the drone’s future visual state. No GPS, no map, no new pictures.">
   <meta name="twitter:image" content="https://xiaopengyou0000.github.io/Vfly-paper/og.jpg?v=3">
 
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -37,7 +37,7 @@
         <a href="#idea">The idea</a>
         <a href="#guess">Watch it guess</a>
         <a href="#flights">Four flights</a>
-        <a href="#test">Does it work?</a>
+        <a href="#test">Control test</a>
         <a class="nav-paper" href="https://arxiv.org/abs/2612.16377" target="_blank" rel="noreferrer">Read the paper <span aria-hidden="true">↗</span></a>
       </nav>
     </div>
@@ -48,7 +48,7 @@
       <div class="wrap">
         <p class="hero-kicker">Vfly · Learning Visual Dynamics for Drone Flight</p>
         <h1>What will the drone<br><em>see next?</em></h1>
-        <p class="deck">Vfly takes 16 frames of camera footage and the pilot’s stick moves. Then it guesses the next four seconds of what the camera will see.</p>
+        <p class="deck">Vfly reads 16 frames of history and the controls already flown, then rolls the model forward under the pilot’s next stick commands to predict the drone’s future visual state.</p>
         <p class="byline">Zhao Tao <span>and</span> Bailing Tian</p>
         <p class="affil">Tianjin University</p>
         <div class="hero-actions">
@@ -81,7 +81,7 @@
       <div class="wrap section-inner">
         <p class="section-kicker">20-second film</p>
         <h2>Same history. Two futures.</h2>
-        <p class="lead">Same 16 frames. Two future stick sequences. Two predicted futures. This cut is 30 frames per second and uses the recorded branch and the mirrored branch from one validation pair.</p>
+        <p class="lead">This is one qualitative example of the model: same 16 frames, two future stick sequences, two predicted visual states. The cut is 30 frames per second and uses the recorded and mirrored branches from one validation pair.</p>
         <figure class="figure video-figure">
           <div class="video-wrap">
             <video controls preload="metadata" poster="promo/vfly-ab-16x9.jpg?v=1" width="1920" height="1080">
@@ -206,9 +206,9 @@
 
     <section class="section" id="test">
       <div class="wrap section-inner">
-        <p class="section-kicker">04 · Does it work?</p>
-        <h2>The stick moves matter.</h2>
-        <p class="lead">Here’s a simple test. Keep the history and the target frame the same, then swap the real stick moves for stick moves from another flight. If Vfly ignored the controls, its guess shouldn’t change much. It changed a lot.</p>
+        <p class="section-kicker">04 · Does it follow the controls?</p>
+        <h2>If the controls change, the guess should change.</h2>
+        <p class="lead">Vfly is trained to map future controls to future visual states. So we test that claim: keep the history and the target frame the same, then swap the real future stick moves for stick moves from another flight. If Vfly ignored the controls, its guess should barely change. It changed a lot.</p>
 
         <div class="scoreboard">
           <div class="score"><strong>64.1%</strong><span>less error than repeating the last frame</span></div>
@@ -245,7 +245,7 @@
             <h3>What this shows</h3>
             <ul>
               <li>It can guess four seconds of visual features in a simulator.</li>
-              <li>It uses the stick moves, and the real ones beat wrong ones.</li>
+              <li>It is conditioned on controls: changing the stick moves changes the predicted visual state.</li>
               <li>It works without GPS, a map, or a 3D scan.</li>
               <li>It needs no new pictures during the guess.</li>
             </ul>
