@@ -1,6 +1,6 @@
 # Vfly · Learning Visual Dynamics for Drone Flight
 
-[Open the project page](https://xiaopengyou0000.github.io/Vfly-paper/) · [Read the paper](https://arxiv.org/abs/2612.16377) · [Hugging Face Papers](https://huggingface.co/papers/2612.16377) · [Hugging Face Space](https://huggingface.co/spaces/tztztz001/Vfly)
+[Open the project page](https://xiaopengyou0000.github.io/Vfly-paper/) · [Read the paper](https://arxiv.org/abs/2612.16377) · [Hugging Face Papers](https://huggingface.co/papers/2612.16377) · [Hugging Face Space](https://huggingface.co/spaces/tztztz001/Vfly) · [知乎](https://zhuanlan.zhihu.com/p/2121305373269410266) · [B站](https://www.bilibili.com/video/BV1fc2uzxEx5)
 
 Zhao Tao and Bailing Tian, Tianjin University.
 
