@@ -1,6 +1,6 @@
 # Vfly · Learning Visual Dynamics for Drone Flight
 
-[Open the project page](https://xiaopengyou0000.github.io/Vfly-paper/) · [Read the paper](https://arxiv.org/abs/2612.16377)
+[Open the project page](https://xiaopengyou0000.github.io/Vfly-paper/) · [Read the paper](https://arxiv.org/abs/2612.16377) · [Hugging Face Papers](https://huggingface.co/papers/2612.16377) · [Hugging Face Space](https://huggingface.co/spaces/tztztz001/Vfly)
 
 Zhao Tao and Bailing Tian, Tianjin University.
 
@@ -11,7 +11,7 @@ next four seconds of what the camera will see. The project page is a plain-langu
 walkthrough of the paper: what the model gets, what it predicts, how the guess is
 tested, and what it still cannot do.
 
-The page includes:
+The page includes a 20-second A/B film, plus:
 
 - A 30 fps simulator clip from the paper’s best validation example.
 - A draggable comparison between the real future frame and Vfly's guess.
@@ -40,6 +40,7 @@ using the recorded-command branch; earlier 10 fps page clips were replaced.
 - `app.js` — video controls, the time slider, the comparison divider, and BibTeX copy.
 - `assets/` — the pipeline figure, the redrawn chart, and the paper grain.
 - `fonts/` — self-hosted fonts and their licenses.
+- `promo/` — the 16:9 A/B film, the 9:16 cut, and their posters.
 - `og.jpg` — the social preview card.
 
 This repository contains the project page, not the training code. The paper has the
